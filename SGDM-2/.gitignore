@@ -1,0 +1,26 @@
+# MATLAB large files
+*.mat
+*.mlx.autosave
+
+# Python models
+*.h5
+*.pth
+*.pt
+*.ckpt
+*.pickle
+*.pkl
+
+# Datasets
+dataset/
+data/
+train/
+test/
+valid/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS junk
+.DS_Store
+Thumbs.db

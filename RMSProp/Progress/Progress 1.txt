@@ -1,0 +1,18 @@
+    % Define categories based on class names
+    bacteriaClasses = {'Apple___Black_rot', 'Peach___Bacterial_spot', 'Tomato___Bacterial_spot'};
+    fungiClasses = {'Apple___Apple_scab', 'Cherry_(including_sour)___Powdery_mildew', 'Grape___Esca_(Black_Measles)', 'Squash___Powdery_mildew'};
+    nematodesClasses = {'Strawberry___Leaf_scorch'};
+    virusClasses = {'Corn_(maize)___Common_rust_', 'Orange___Haunglongbing_(Citrus_greening)', 'Tomato___Tomato_mosaic_virus', 'Tomato___Tomato_Yellow_Leaf_Curl_Virus'};
+
+    % Check the category of the classified label
+    if any(strcmp(label, bacteriaClasses))
+        category = 'Bacteria';
+    elseif any(strcmp(label, fungiClasses))
+        category = 'Fungi';
+    elseif any(strcmp(label, nematodesClasses))
+        category = 'Nematodes';
+    elseif any(strcmp(label, virusClasses))
+        category = 'Virus';
+    else
+        category = 'Normal';
+    end
